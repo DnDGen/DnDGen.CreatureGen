@@ -10562,7 +10562,7 @@
   </collection>
   <collection>
     <name>Dire Rat-Small-Bite-True-Disease</name>
-    <entry>1d3@Piercing/Slashing/Bludgeoning@</entry>
+    <entry>1d4@Piercing/Slashing/Bludgeoning@</entry>
   </collection>
   <collection>
     <name>Dire Rat-Small-Disease-False-Filth Fever</name>
@@ -10574,7 +10574,7 @@
   </collection>
   <collection>
     <name>Dire Rat-Medium-Bite-True-Disease</name>
-    <entry>1d4@Piercing/Slashing/Bludgeoning@</entry>
+    <entry>1d6@Piercing/Slashing/Bludgeoning@</entry>
   </collection>
   <collection>
     <name>Dire Rat-Medium-Disease-False-Filth Fever</name>
