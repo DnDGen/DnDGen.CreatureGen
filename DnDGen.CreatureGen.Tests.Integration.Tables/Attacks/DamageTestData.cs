@@ -2199,7 +2199,9 @@ namespace DnDGen.CreatureGen.Tests.Integration.Tables.Attacks
 
             attackDamages.Add(BuildData(CreatureConstants.Rat, "Bite", "1d3", biteDamageType));
 
-            attackDamages.Add(BuildData(CreatureConstants.Rat_Dire, "Bite", "1d3", biteDamageType));
+            //INFO: Dire Rat bite: https://www.d20srd.org/srd/monsters/direRat.htm
+            //INFO: Increased Damage By Size: https://www.d20srd.org/srd/improvingMonsters.htm
+            attackDamages.Add(BuildData(CreatureConstants.Rat_Dire, "Bite", "1d4", biteDamageType));
             attackDamages.Add(BuildData(CreatureConstants.Rat_Dire, "Filth Fever",
                     "1d3", AbilityConstants.Dexterity, "Incubation period 1d3 days",
                     "1d3", AbilityConstants.Constitution, "Incubation period 1d3 days"));
